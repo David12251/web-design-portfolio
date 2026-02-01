@@ -20,3 +20,6 @@ A professional portfolio showcasing my HTML and CSS skills.
 - Contact form with blue submit button
 - Clean navigation
 - Professional layout
+## Ready for GitHub
+All files committed locally.
+Next step: Push to GitHub repository.

@@ -1,0 +1,175 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: darkslategray; 
+    background-color: darkslateblue; 
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: midnightblue; 
+    padding: 15px 0;
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 3px solid lightsteelblue;
+}
+
+header {
+    width: 80%;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+}
+
+header h1 {
+    color: teal; 
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 1.2em;
+    color: dimgray; 
+    font-weight: 400;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: teal;
+    color: white;
+    margin-top: 30px;
+    border-top: 3px solid lightsteelblue;
+}
+
+main {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid lightgray;
+}
+
+section h2 {
+    color: teal;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid cornflowerblue;
+}
+
+section h3 {
+    color: teal;
+    margin: 20px 0 15px 0;
+    font-weight: 600;
+    font-size: 1.4em;
+}
+
+p {
+    margin-bottom: 15px;
+    color: darkslategray;
+    font-size: 1em;
+}
+
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    color: darkslategray;
+}
+
+li {
+    margin-bottom: 8px;
+    font-size: 1em;
+    color: darkslategray;
+    line-height: 1.5;
+}
+
+section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+section table th, td {
+    border: 1px solid lightgray;
+}
+
+section table th {
+    background-color: lightsteelblue;
+    color: teal;
+    font-weight: 600;
+    padding: 12px;
+    text-align: left;
+}
+
+section td {
+    padding: 10px;
+    color: darkslategray;
+}
+
+form {
+    background-color: whitesmoke; 
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid lightgray;
+    font-size: 1em;
+    font-family: inherit;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+button {
+    background-color: dodgerblue; 
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: royalblue; 
+}
+
+img {
+    border: 3px solid darkviolet; 
+    margin: 15px 0;
+    border-radius: 50%;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    margin: 0 15px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: cornflowerblue; 
+    color: white;
+}
